@@ -1,0 +1,2 @@
+revisar o codigo do .map do componentes Emergencia: entender e validar
+que entendeu a logica, linha 14 a 20.
